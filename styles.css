@@ -239,3 +239,16 @@ body {
   padding: 1rem;
   font-size: 0.9rem;
 }
+
+/* etiqueta de estado en proyectos */
+.badge {
+  display: inline-block;
+  margin-left: 0.5rem;
+  padding: 0.1rem 0.6rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  vertical-align: middle;
+  color: var(--color-h1-sombra);
+  background: var(--color-h2);
+  border-radius: 999px;
+}
